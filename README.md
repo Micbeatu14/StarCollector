@@ -2,7 +2,7 @@
 
 A turn-based console game in Java. You move around a 10 × 10 grid collecting stars, and the goal is to pick up three in as few moves as possible.
 
-I built it in January 2023 as my final project for grade 11 computer science.
+**Built:** January 11 to 18, 2023, as my final project for grade 11 computer science.
 
 ## How it plays
 
